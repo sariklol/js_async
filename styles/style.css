@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1b8235;
+    font-family: "Saira", sans-serif;
+}
+
+h2 {
+    border: 1px solid yellowgreen;
+    border-radius: 15px;
+    padding: 5px;
+    width: 350px;
+    background: #0f1b76;
+    color: sandybrown;
+}
+
+p,
+h3 {
+    width: 350px;
+    border: 1px solid yellowgreen;
+    border-radius: 15px;
+    padding: 15px;
+    background: #0f1b76;
+    color: sandybrown;
+}
+
+.load {
+    color: yellowgreen;
+    text-align: center;
+    margin: 20px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 10px 10px;
+}
+
+.smth-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+    background: #470988;
+    color: rgb(98, 185, 27);
+    border-radius: 15px;
+    padding: 5px;
+}
